@@ -1,0 +1,25 @@
+/* Pharmacy Portal 2.0 — shared styles */
+:root { --brand:#6b2c91; --brand-light:#f3e8fa; --ok:#1d7a3a; --bad:#b3261e; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Arial, sans-serif; color:#222; background:#fafafa; }
+header { background:var(--brand); color:#fff; padding:14px 24px 0; }
+header h1 { margin:0 0 10px; font-size:1.35rem; }
+nav { display:flex; flex-wrap:wrap; gap:4px; padding-bottom:10px; }
+nav a { color:#fff; text-decoration:none; padding:5px 10px; border-radius:6px; font-size:.93rem; background:rgba(255,255,255,.12); }
+nav a:hover, nav a.active { background:#fff; color:var(--brand); }
+main { max-width:1100px; margin:24px auto; padding:0 24px; }
+h2, h3 { color:var(--brand); }
+table { width:100%; border-collapse:collapse; background:#fff; margin:10px 0 24px; }
+th, td { padding:7px 10px; border:1px solid #e2e2e2; text-align:left; font-size:.92rem; vertical-align:top; }
+th { background:var(--brand-light); color:#3d1857; }
+form { background:#fff; border:1px solid #e2e2e2; border-radius:8px; padding:16px 20px; margin-bottom:20px; }
+label { display:block; font-weight:600; margin:10px 0 4px; }
+input, select, textarea { width:100%; max-width:420px; padding:8px; border:1px solid #bbb; border-radius:6px; font:inherit; font-weight:400; display:block; margin-top:4px; }
+button { margin-top:12px; background:var(--brand); color:#fff; border:0; padding:9px 18px; border-radius:6px; font:inherit; cursor:pointer; }
+.msg { padding:10px 14px; border-radius:6px; margin-bottom:16px; }
+.msg.ok { background:#e6f4ea; color:var(--ok); border:1px solid #b7dfc2; }
+.msg.err { background:#fdecea; color:var(--bad); border:1px solid #f3c2bd; }
+.low { color:var(--bad); font-weight:600; }
+.muted { color:#666; font-size:.9rem; }
+details { margin-bottom:20px; }
+footer { text-align:center; color:#888; font-size:.85rem; padding:24px; }
