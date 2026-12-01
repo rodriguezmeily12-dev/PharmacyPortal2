@@ -6,21 +6,21 @@ This is a pharmacy portal that manages patients, pharmacists, medications, presc
 
 ## 1. Environment
 
-Fill in the versions you actually used. The XAMPP Control Panel title shows the XAMPP version, and the phpMyAdmin home page shows the PHP and database versions.
-
 | Component | Version / setting |
 |---|---|
-| XAMPP | _e.g. 8.2.12_ |
-| PHP | _e.g. 8.2.12_ (PHP 8.0 or newer is required) |
-| Database | _e.g. MariaDB 10.4.32_ |
-| Apache port | _80 (default)_ |
-| MySQL port | _3306 (default)_ |
+| XAMPP (macOS) | 8.2.4-0 |
+| Apache | 2.4.56 |
+| PHP | 8.2.4 (PHP 8.0 or newer is required) |
+| Database | MariaDB 10.4.28 (bundled with XAMPP) |
+| phpMyAdmin | 5.2.1 |
+| Apache port | 80 (default) |
+| MySQL port | 3306 (default) |
 
-The project was also tested with PHP 8.3 and MariaDB 10.11.
+The SQL scripts were also tested in MySQL Workbench against MySQL Community Server. The full report with screenshots and test results is in **PharmacyPortal2_Report.pdf**.
 
 ## 2. Install and run in XAMPP (Windows)
 
-1. Put the project folder at `C:\xampp\htdocs\PharmacyPortal2\`. `index.php`, `PharmacyDatabase.php`, `PharmacyServer.php`, `templates/` and `assets/` must be directly inside it.
+1. Put the project folder at `C:\xampp\htdocs\PharmacyPortal2\` (Windows) or `/Applications/XAMPP/xamppfiles/htdocs/PharmacyPortal2/` (macOS). `index.php`, `PharmacyDatabase.php`, `PharmacyServer.php`, `templates/` and `assets/` must be directly inside it.
 2. Open the **XAMPP Control Panel** and start **Apache** and **MySQL**.
 3. Open `http://localhost/phpmyadmin/`, click the **SQL** tab (or use **Import**) and run these three files **in this order**:
    1. `sql/schema.sql`: creates `pharmacy_portal_db` and the five tables with their constraints
